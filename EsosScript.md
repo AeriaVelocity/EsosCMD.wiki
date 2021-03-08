@@ -13,11 +13,15 @@ Currently, these are the available commands as of version 0.1:
 Example 'hello world' script:
 ```
 escript 0.1
-/// Defines version number
+/// Hello World
 
-log Hello, World!
+log Hello World!
+
+end
 ```
 Output:
 ```
+Reading hello.ess...
 
+Hello World!
 ```
